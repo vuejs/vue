@@ -227,7 +227,8 @@ function renderAsyncComponent (node, isRoot, context) {
     )
     if (resolvedNode) {
       if (resolvedNode.componentOptions) {
-        // normal component
+        // Preserve ancestor data inherited by the async placeholder.
+        resolvedNode.parent = node.parent
         renderComponent(resolvedNode, isRoot, context)
       } else if (!Array.isArray(resolvedNode)) {
         // single return node from functional component
