@@ -10,7 +10,7 @@ import { warn, isIE9, isIE, isEdge } from 'core/util/index'
 
 /* istanbul ignore if */
 if (isIE9) {
-  // http://www.matts411.com/post/internet-explorer-9-oninput/
+  // IE9 does not fire the input event on backspace/delete/cut/drag-drop
   document.addEventListener('selectionchange', () => {
     const el = document.activeElement
     // @ts-expect-error
