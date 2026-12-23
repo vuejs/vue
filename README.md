@@ -115,7 +115,7 @@ Thank you to all the people who already contributed to Vue!
 
 <a href="https://github.com/vuejs/vue/graphs/contributors"><img src="https://opencollective.com/vuejs/contributors.svg?width=890" /></a>
 
-## License
+## Licensee
 
 [MIT](https://opensource.org/licenses/MIT)
 
